@@ -1,0 +1,20 @@
+{
+  "name": "cutboost-styles",
+  "version": "1.0.0",
+  "description": "Free motion video skill for Claude Code and Codex by CutBoost: a short script becomes a finished video in any of ten hand-built styles, Arabic first, with sound effects and a live guide.",
+  "author": {
+    "name": "CutBoost",
+    "email": "support@cutboost.com",
+    "url": "https://cutboost.com"
+  },
+  "homepage": "https://cutboost.com/free#styles",
+  "keywords": [
+    "motion graphics",
+    "video styles",
+    "arabic",
+    "reels",
+    "explainer",
+    "video",
+    "skill"
+  ]
+}

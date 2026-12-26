@@ -1,0 +1,14 @@
+{
+  "name": "cutboost-styles",
+  "owner": {
+    "name": "CutBoost",
+    "email": "support@cutboost.com"
+  },
+  "plugins": [
+    {
+      "name": "cutboost-styles",
+      "source": "./",
+      "description": "Free motion video skill for Claude Code and Codex by CutBoost: a short script becomes a finished video in any of ten hand-built styles, Arabic first, with sound effects and a live guide."
+    }
+  ]
+}
